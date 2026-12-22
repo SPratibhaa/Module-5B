@@ -12,10 +12,34 @@ To write a Python program using **NumPy** that finds the indices where elements 
 4. **Find Indices**: Use `np.where()` to get the indices where the conditions `x >= y` are satisfied.
 5. **Print Indices**: Print the indices where the condition holds true.
 
-## 🧾 Program
+## 💻 Program
 
-Add code here
+```python
+import numpy as np
 
-## Output
+# Define two NumPy arrays of the same shape
+x = np.array([10, 25, 30, 40, 50])
+y = np.array([15, 25, 20, 45, 50])
 
-## Result
+# Find indices where elements in x are greater than or equal to y
+indices = np.where(x >= y)
+
+# Display the arrays and the resulting indices
+print("Array x:", x)
+print("Array y:", y)
+print("Indices where x >= y:", indices[0])
+
+```
+
+## 📤 Output
+
+```text
+Array x: [10 25 30 40 50]
+Array y: [15 25 20 45 50]
+Indices where x >= y: [1 2 4]
+
+```
+
+## ✅ Result
+
+Thus, the Python program using NumPy to find the indices where elements in array `x` are greater than or equal to their corresponding elements in array `y` was executed successfully and the output was verified.
